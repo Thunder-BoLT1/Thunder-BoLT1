@@ -49,8 +49,8 @@ I am a Computer Engineering student specializing in the intersection of high-lev
 
 ## 📊 GitHub Stats
 <p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=Mazen91235&show_icons=true&theme=tokyonight" alt="Mazen's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mazen91235&layout=compact&theme=tokyonight" alt="Top Langs" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Mazen91235&show_icons=true&theme=tokyonight" alt="Mazen's GitHub stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Mazen91235&layout=compact&theme=tokyonight" alt="Top Langs" />
 </p>
 
 ---
